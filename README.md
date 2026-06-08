@@ -83,8 +83,22 @@ Breaks down DDA's green infrastructure across 7 administrative zones.
 `Looker Studio` · `Google Sheets` · `Data Blending` · `Calculated Fields` · `Conditional Formatting` · `KPI Scorecards` · `ISFR Data Parsing`
 
 ---
+## Dashboard
+#### Overview and trends 
+<img src="https://github.com/Sourabh3024/-Urban-Green-Cover-Monitoring-Report-/blob/6da47974b1c16e90100d7c598d758aa98c0d36c0/1.jpg" width="600">
 
-## Looker Studio File Link [https://datastudio.google.com/reporting/24b08666-e4d9-49a8-8072-9d115fe558a9]
+#### District Analysis
+<img src="https://github.com/Sourabh3024/-Urban-Green-Cover-Monitoring-Report-/blob/6da47974b1c16e90100d7c598d758aa98c0d36c0/2.jpg" width="600">
+
+#### Agency Performance
+<img src="https://github.com/Sourabh3024/-Urban-Green-Cover-Monitoring-Report-/blob/6da47974b1c16e90100d7c598d758aa98c0d36c0/3.jpg" width="600">
+
+#### DDA Zone Data
+<img src="https://github.com/Sourabh3024/-Urban-Green-Cover-Monitoring-Report-/blob/6da47974b1c16e90100d7c598d758aa98c0d36c0/4.jpg" width="600">
+
+
+### Looker Studio File Link 
+[https://datastudio.google.com/reporting/24b08666-e4d9-49a8-8072-9d115fe558a9]
 
 ### 👤 Author
 **Sourabh Kumar** | Office Assistant, DDA – Landscape & Environmental Planning  
